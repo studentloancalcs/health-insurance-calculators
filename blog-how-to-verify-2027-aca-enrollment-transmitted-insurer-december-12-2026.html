@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5586HWYPB0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5586HWYPB0');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HealthCare.gov confirms your 2027 plan selection but the insurer has no record of you. With only three days left before the December 15 deadline, here is exactly how to verify that your enrollment file was transmitted to the carrier, how to find and fix a stuck 834 EDI file, and the Marketplace plus insurer scripts that reconcile both sides before January 1 coverage activates.">
+    <meta name="keywords" content="2027 ACA enrollment transmitted to insurer, HealthCare.gov 834 file not sent, insurer no record of ACA enrollment 2026, how to confirm aca plan with carrier December 2026, marketplace enrollment file stuck 2026, binder payment no record insurer, verify aca enrollment January 1 2027 coverage, HealthCare.gov carrier mismatch, 834 EDI transaction ACA, how to check aca enrollment with insurance company December 12 2026">
+    <title>How to Verify Your 2027 ACA Plan Enrollment Was Transmitted to the Insurer Between December 12 and December 15, 2026 &mdash; Closing the Marketplace-to-Carrier Gap Before January 1 Coverage</title>
+    <link rel="canonical" href="https://studentloancalcs.github.io/health-insurance-calculators/blog-how-to-verify-2027-aca-enrollment-transmitted-insurer-december-12-2026.html">
+    <meta property="og:title" content="How to Verify Your 2027 ACA Enrollment Was Transmitted to the Insurer Before December 15, 2026">
+    <meta property="og:description" content="HealthCare.gov confirmed your plan but the insurer has no record of you. Three days to close the gap. The 834 EDI transmission, how to check both sides, and Call Center scripts that reconcile Marketplace and carrier before January 1.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://studentloancalcs.github.io/health-insurance-calculators/blog-how-to-verify-2027-aca-enrollment-transmitted-insurer-december-12-2026.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="2027 ACA: Verify Your Enrollment Reached the Insurer Before December 15">
+    <meta name="twitter:description" content="A plan selection on HealthCare.gov is only half the enrollment. The 834 EDI file still has to reach the insurer, and in the final week the lag can run 72 hours or more. Here is how to close the gap.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        .bg-teal-primary { background-color: #0D9488; }
+        .bg-teal-dark { background-color: #134E4A; }
+        .bg-teal-light { background-color: #F0FDFA; }
+        .text-teal-primary { color: #0D9488; }
+        .text-teal-dark { color: #134E4A; }
+        .text-coral { color: #F97316; }
+        .nav-link { color: #4B5563; transition: color 0.3s ease; }
+        .nav-link:hover { color: #0D9488; }
+        article { max-width: 800px; margin: 0 auto; }
+        article h2 { font-size: 1.875rem; font-weight: bold; color: #134E4A; margin-top: 2rem; margin-bottom: 1rem; }
+        article h3 { font-size: 1.25rem; font-weight: 600; color: #0D9488; margin-top: 1.5rem; margin-bottom: 0.75rem; }
+        article p { line-height: 1.75; color: #374151; margin-bottom: 1rem; }
+        article ul, article ol { margin: 1.5rem 0 1.5rem 2rem; line-height: 1.75; color: #374151; }
+        article li { margin-bottom: 0.5rem; }
+        .info-box { background-color: #F0FDFA; border-left: 4px solid #0D9488; padding: 1.5rem; margin: 1.5rem 0; border-radius: 0.5rem; }
+        .warning-box { background-color: #FEF3C7; border-left: 4px solid #F97316; padding: 1.5rem; margin: 1.5rem 0; border-radius: 0.5rem; }
+        .alert-box { background-color: #FEE2E2; border-left: 4px solid #DC2626; padding: 1.5rem; margin: 1.5rem 0; border-radius: 0.5rem; }
+        .step-box { background-color: #F0FDFA; border: 1px solid #0D9488; padding: 1.5rem; margin: 1.5rem 0; border-radius: 0.5rem; }
+        .step-box .step-number { display: inline-block; background-color: #0D9488; color: white; width: 2rem; height: 2rem; border-radius: 50%; text-align: center; line-height: 2rem; font-weight: bold; margin-right: 0.75rem; }
+        .calculator-link { display: inline-block; background-color: #0D9488; color: white; padding: 0.75rem 1.5rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; transition: background-color 0.3s ease; margin: 0.5rem 0.5rem 0.5rem 0; }
+        .calculator-link:hover { background-color: #134E4A; }
+        .comparison-table table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem 0; font-size: 0.95rem; }
+        .comparison-table th, .comparison-table td { padding: 0.75rem; text-align: left; border-bottom: 1px solid #D1D5DB; }
+        .comparison-table th { background-color: #F0FDFA; color: #134E4A; font-weight: 600; }
+    </style>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "How to Verify Your 2027 ACA Plan Enrollment Was Transmitted to the Insurer Between December 12 and December 15, 2026 - Closing the Marketplace-to-Carrier Gap Before January 1 Coverage",
+      "description": "Three days before the December 15, 2026 deadline for January 1, 2027 coverage, the most common silent failure in the ACA enrollment process is the handoff between HealthCare.gov and the insurer. This guide explains what the 834 EDI file is in plain language, why the Marketplace confirmation is only half of enrollment, how to verify that the insurer has received your record, how to reconcile mismatches between the two systems, how to coordinate the binder premium payment when the insurer has no account for you yet, and what documentation to save if the gap is not closed by the deadline.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "author": { "@type": "Organization", "name": "HealthCalc Team" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HealthCalc",
+        "logo": { "@type": "ImageObject", "url": "https://studentloancalcs.github.io/health-insurance-calculators/favicon.svg" }
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is an 834 EDI file and why does it matter for my 2027 ACA enrollment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 834 is the Electronic Data Interchange transaction that HealthCare.gov (or a state-based Marketplace) uses to transmit enrollment information to the insurance carrier. When you select a plan on the Marketplace and click confirm, the Marketplace does two things. It shows you a confirmation screen, which is immediate. And it generates an 834 file that is queued for transmission to the carrier, which is not immediate. In normal volume, the 834 reaches the insurer within 24 to 72 hours. In the final week of open enrollment, when daily enrollment volume can be ten or twenty times higher than the first week, the 834 queue can run 5 to 7 days behind, and some files get stuck in error states that require manual intervention to resend. Your enrollment is not fully complete until the insurer has the 834, set up your account, generated an invoice for the first month's premium, and received that premium. If any step in that chain fails, you have a Marketplace confirmation but no actual coverage on January 1."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I tell if my 2027 ACA enrollment reached the insurer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check both sides independently. On the Marketplace side, log in to HealthCare.gov (or your state Marketplace). Go to your 2027 application, click on the plan name, and look for a status that says 'Enrollment Confirmed' AND a line that says 'Sent to [Insurer Name] on [date].' If the second line is missing or reads 'Pending Transmission,' the 834 has not yet been sent. On the insurer side, call the insurer's member services line using the number listed on the Marketplace plan details page. Give them your name, date of birth, Social Security number (last four), and the plan name or HIOS identifier. Ask: 'Do you have an enrollment record for me with a January 1, 2027 effective date?' If yes, ask for your member ID number, group number (if applicable), the premium amount, and the binder payment deadline. If no, you have a transmission gap that needs to be resolved before December 15."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I do if HealthCare.gov confirmed my plan but the insurer has no record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three actions in parallel. First, call the Marketplace Call Center at 1-800-318-2596 and report that the insurer has no record. Ask the representative to look at the 834 transmission log for your record. They can usually see whether the file was sent, whether it was rejected by the carrier, and whether a resend is queued. Request a case reference number. Second, call the insurer back and ask to speak with the Marketplace enrollment team specifically (not general member services). Give them the Marketplace case number from the first call. They can look for your record in their inbound 834 inbox and manually process it if it arrived but was not posted. Third, if neither side can locate the file within 24 hours, escalate on the Marketplace side to Tier 2 or the Advanced Resolution Casework team. Casework can force a manual retransmission of the 834 and, in documented cases, can grant a retroactive January 1 effective date even if the gap is not closed until early January."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I pay the binder premium if the insurer has no account for me yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You cannot pay the binder premium through the insurer's standard billing system until the insurer has set up your account, which only happens after the 834 posts. Do not send a check hoping it will be applied later - a check without a member ID typically gets returned or sits in unidentified payments. Three workarounds. First, if the insurer has an enrollment-pending team (most do during OEP), they can create a provisional account and give you a payment method before the 834 posts. Ask when you call. Second, HealthCare.gov offers a direct binder payment option for selected carriers, where you can pay through the Marketplace at plan confirmation and the Marketplace routes the payment. Confirm during plan selection that this option is active for your insurer. Third, if the insurer insists on waiting for the 834, document the attempt in writing (email, member portal message, call reference number) with a statement that you are ready to pay as soon as a billing record exists. That documentation protects your January 1 effective date if the insurer applies the premium retroactively."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the deadline for the insurer to receive my enrollment and my binder payment for January 1, 2027 coverage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two separate deadlines. The plan selection deadline on HealthCare.gov is 11:59 p.m. local time on December 15, 2026. That is the hard deadline for the Marketplace side. The binder payment deadline is set by each insurer individually, but most carriers require the binder premium to be received by December 31, 2026 for January 1 coverage, and some grant an extension to January 10, 2027 for the first month only. The transmission of the 834 from the Marketplace to the insurer has no published deadline because it is a backend system, but in practice it has to happen before the binder payment deadline so that the insurer can generate an invoice. Expect the transmission to complete within 72 hours of plan selection in normal conditions; in the final week of OEP, assume a 5 to 7 day lag and build it into your timeline. If you selected your plan on December 15 at 11:00 p.m., the 834 may not reach the insurer until December 20, which gives you 11 days to pay the binder before the typical December 31 cutoff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If the 834 transmission fails and the deadline passes, what are my options?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You have a strong case for the Exceptional Circumstances Special Enrollment Period, which can grant a retroactive January 1 effective date when a Marketplace system error prevented completion of enrollment. The documentation you need is the Marketplace case reference number showing the 834 was queued or failed, the date and time of your plan selection confirmation screenshot, the insurer's written or verbal statement that they had no record, and any correspondence showing your attempts to resolve the gap before December 15. File the Exceptional Circumstances SEP request within 60 days of the missed deadline. The Casework team reviews these case by case. In documented 834 failures, the Marketplace has a track record of granting retroactive coverage back to January 1 - the premium tax credit applies retroactively as well, so you are not paying the full unsubsidized premium for the gap months. The alternative, missing the January 1 effective date and waiting for a February 1 start through standard open enrollment (which still requires enrollment by January 15), creates a January coverage gap that the Exceptional Circumstances path avoids."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this problem happen on state-based Marketplaces too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every state-based Marketplace (Covered California, New York State of Health, Pennie, Covered Colorado, Access Health CT, Your Health Idaho, Maryland Health Connection, Massachusetts Health Connector, MNsure, Nevada Health Link, GetCoveredNJ, beWellnm, HealthSourceRI, Vermont Health Connect, Virginia Insurance Marketplace, Washington Healthplanfinder, and DC Health Link) uses the 834 EDI transaction to transmit enrollment to the carrier, because 834 is the ACA standard mandated by HIPAA for all qualified health plan enrollments. State-based Marketplaces often have shorter transmission queues than HealthCare.gov because they serve fewer enrollees, but they also have smaller IT teams for manual resolution. The escalation path differs - each state has its own ombudsman or advocate rather than HealthCare.gov's Casework team. Covered California routes to the Service Center with a dedicated enrollment reconciliation team. New York State of Health runs year-round enrollment for subsidized plans, so the December 15 deadline is less consequential but the January 1 transmission timeline still matters. Verify the exact escalation path for your state Marketplace at its website or by calling its call center."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my broker or Navigator see the 834 transmission status?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partially. Certified HealthCare.gov agents and brokers have an agent portal that shows the Marketplace-side status of each enrollment they wrote, including whether the 834 has been generated and whether it has been transmitted. They cannot see the carrier-side receipt, but they often have direct phone or secure message contacts at the major carriers' Marketplace enrollment teams and can confirm receipt faster than a consumer call. Navigators have similar backend access through the Navigator portal. Both can be reached through localhelp.healthcare.gov. If you did not use a broker or Navigator to enroll, you can still contact one now and grant them authorization to assist with your existing enrollment - the authorization process takes about 10 minutes through the Marketplace account. During the final OEP week, assisters often have Saturday and Sunday availability by phone or video and can clear a transmission problem faster than you can on your own."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="bg-teal-primary text-white w-8 h-8 rounded flex items-center justify-center font-bold text-lg">$</div>
+                    <span class="font-bold text-xl text-teal-dark">HealthCalc</span>
+                </div>
+                <div class="hidden md:flex gap-8">
+                    <a href="index.html" class="nav-link text-sm font-medium">Home</a>
+                    <a href="plan-cost-calculator.html" class="nav-link text-sm font-medium">Plan Cost</a>
+                    <a href="aca-subsidy-calculator.html" class="nav-link text-sm font-medium">ACA Subsidy</a>
+                    <a href="procedure-cost.html" class="nav-link text-sm font-medium">Procedures</a>
+                    <a href="drug-cost-finder.html" class="nav-link text-sm font-medium">Drugs</a>
+                    <a href="blog.html" class="text-teal-primary text-sm font-medium">Blog</a>
+                </div>
+                <button class="md:hidden p-2" id="mobileMenuBtn">
+                    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            <div id="mobileMenu" class="hidden md:hidden pb-4">
+                <a href="index.html" class="block nav-link text-sm font-medium py-2">Home</a>
+                <a href="plan-cost-calculator.html" class="block nav-link text-sm font-medium py-2">Plan Cost</a>
+                <a href="aca-subsidy-calculator.html" class="block nav-link text-sm font-medium py-2">ACA Subsidy</a>
+                <a href="procedure-cost.html" class="block nav-link text-sm font-medium py-2">Procedures</a>
+                <a href="drug-cost-finder.html" class="block nav-link text-sm font-medium py-2">Drugs</a>
+                <a href="blog.html" class="block text-teal-primary text-sm font-medium py-2">Blog</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="bg-gray-50 border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <div class="text-sm text-gray-600">
+                <a href="index.html" class="text-teal-primary hover:text-teal-dark">Home</a>
+                <span class="mx-2">/</span>
+                <a href="blog.html" class="text-teal-primary hover:text-teal-dark">Blog</a>
+                <span class="mx-2">/</span>
+                <span>Verify 2027 ACA Enrollment Reached the Insurer &mdash; December 12</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article -->
+    <article class="py-12 md:py-16 px-4 sm:px-6 lg:px-8">
+        <header class="mb-8">
+            <h1 class="text-4xl font-bold text-teal-dark mb-4">How to Verify Your 2027 ACA Plan Enrollment Was Transmitted to the Insurer Between December 12 and December 15, 2026 &mdash; Closing the Marketplace-to-Carrier Gap Before January 1 Coverage</h1>
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center text-sm text-gray-600">
+                <div>
+                    <p><strong>By HealthCalc Team</strong></p>
+                    <p>Published December 12, 2026</p>
+                </div>
+                <div class="mt-4 md:mt-0 text-right">
+                    <p><strong>12 min read</strong></p>
+                </div>
+            </div>
+        </header>
+
+        <section>
+            <p>You went through the whole process. You logged in to HealthCare.gov, compared plans, picked one, clicked confirm, and saw the green check mark that said &quot;Enrollment Complete.&quot; Then you called the insurer the next day to ask about your member ID &mdash; and the person on the other end said they had no record of you. If that has happened to you between now and December 15, 2026, you are not alone, and the problem is not permanent. But it is also not something you can leave for January to sort out. The Marketplace confirmation screen is only half of an ACA enrollment. The other half is a backend file called an 834 EDI transaction, and it is the single most common silent failure point in the final week of open enrollment. This guide walks through what the 834 is, how to confirm it reached the insurer, and what to do if it did not.</p>
+
+            <div class="alert-box">
+                <strong>Three days left before the December 15, 2026 plan-selection deadline for January 1, 2027 coverage.</strong> A plan selected on HealthCare.gov that never reaches the insurer still counts as a plan selection on the Marketplace side &mdash; but without the insurer's record and the binder payment, no coverage actually activates. Check both sides now, before the Call Centers are overwhelmed by the December 14 and 15 crush.
+            </div>
+
+            <!-- AdSense placement 1 -->
+
+            <h2>What the 834 EDI transaction actually does</h2>
+
+            <p>The 834 is an Electronic Data Interchange transaction standardized by HIPAA as the format every ACA Marketplace uses to send enrollment information to every insurance carrier. When you click &quot;Confirm Enrollment&quot; on HealthCare.gov, three things happen in parallel, but only one of them is visible to you. First, the Marketplace records your plan selection in its own database and shows you a confirmation screen &mdash; this is immediate. Second, the Marketplace calculates your advance premium tax credit (APTC) and cost-sharing reduction (CSR) eligibility and records those too &mdash; also immediate. Third, the Marketplace queues an 834 file to the insurer with your name, date of birth, Social Security number, household size, chosen plan, effective date, and APTC amount &mdash; this one is not immediate, and this one is where things go wrong.</p>
+
+            <p>In normal volume, the 834 reaches the insurer's enrollment system within 24 to 72 hours. The insurer parses the file, creates a member record, assigns a member ID number, generates an invoice for the first month's premium (the &quot;binder payment&quot;), and mails a welcome packet or activates an online portal account. At that point, both sides &mdash; Marketplace and insurer &mdash; have a matching record, and the enrollment is complete.</p>
+
+            <p>The trouble is that in the final week of open enrollment, daily enrollment volume on HealthCare.gov typically runs ten to twenty times higher than the first week. The 834 transmission queue can run 5 to 7 days behind rather than the usual 1 to 3. Some files get stuck in error states &mdash; a parsing failure on the insurer's side, a data mismatch between Marketplace and carrier records, a timeout during the transmission window &mdash; and those errors require manual intervention on one side or the other to resolve. The person who enrolled on November 30 and got the confirmation screen may have had their 834 processed within a day. The person who enrolls on December 14 at 9:00 p.m. may wait until December 20.</p>
+
+            <h2>Why this matters even if you have the Marketplace confirmation</h2>
+
+            <p>An unresolved 834 transmission means the insurer does not know you exist. The practical consequences are concrete. There is no account for you to pay into when you try to make the binder payment. Your doctor cannot verify you as an active member when you call to confirm your first appointment in January. The pharmacy cannot run your prescription against the insurer's formulary. The hospital cannot verify coverage if you have an emergency on January 2. All of these problems resolve themselves once the 834 posts and the insurer sets up your record. But until it does, &quot;I enrolled&quot; and &quot;I have coverage&quot; are not the same sentence.</p>
+
+            <p>If you want to double-check what the real cost of your chosen plan should look like once it is active &mdash; so you have a baseline when you call the insurer to confirm &mdash; use our <a href="plan-cost-calculator.html" class="text-teal-primary hover:text-teal-dark font-semibold">Plan Cost Calculator</a> to estimate the full annual cost including premium, deductible, and typical copays.</p>
+
+            <h2>Step 1: Confirm the Marketplace side</h2>
+
+            <p>Log in to HealthCare.gov (or your state Marketplace). From your dashboard, click on your 2027 application, then click on the plan name. Look for two specific pieces of information.</p>
+
+            <ul>
+                <li><strong>Enrollment status.</strong> It should read &quot;Enrollment Confirmed&quot; or &quot;Coverage Starts 01/01/2027.&quot; If it reads &quot;Pending,&quot; &quot;Awaiting Confirmation,&quot; or &quot;In Review,&quot; your enrollment is not yet locked in on the Marketplace side &mdash; see our guide on <a href="blog-how-to-handle-2027-aca-pending-review-december-8-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">handling a 2027 ACA pending review</a> before you worry about transmission.</li>
+                <li><strong>Transmission status.</strong> On HealthCare.gov this appears on the plan detail page as &quot;Sent to [Insurer Name] on [date]&quot; or similar. On some state Marketplaces it appears in a separate &quot;Enrollment History&quot; or &quot;Activity&quot; tab. If the transmission line is missing or reads &quot;Pending Transmission,&quot; the 834 has been queued but has not yet gone out.</li>
+            </ul>
+
+            <div class="info-box">
+                <strong>If Marketplace shows &quot;Sent on [date]&quot; but it was more than 72 hours ago and the insurer still has no record,</strong> the transmission went out but was rejected or lost on the carrier side. This is an insurer-side problem, not a Marketplace problem, and it needs to be resolved through the insurer's Marketplace enrollment team &mdash; which is a different team from general member services.
+            </div>
+
+            <h2>Step 2: Confirm the insurer side</h2>
+
+            <p>Call the insurer directly. Use the phone number listed on the Marketplace plan details page, not a number you find through a general search, which during OEP is more likely to route you to the wrong department or to a third-party sales line. When you reach the automated menu, select the option for &quot;member services&quot; or &quot;existing member.&quot; If prompted for a member ID, press zero or say &quot;representative&quot; until you reach a human.</p>
+
+            <p>Have four pieces of information ready before you start the call: your full legal name as it appears on the Marketplace application, your date of birth, the last four digits of your Social Security number, and the plan name or HIOS plan ID (visible on the Marketplace plan details page as a 14-character identifier).</p>
+
+            <h3>A script that gets to the answer fast</h3>
+
+            <div class="step-box">
+                <p>&quot;Hi, I enrolled in [Plan Name] through HealthCare.gov with a January 1, 2027 effective date. The Marketplace shows the enrollment was transmitted to you on [date]. I want to confirm you have received the enrollment file and that there is an account set up for me. My name is [Name], date of birth [DOB], last four of SSN [XXXX], and the plan HIOS ID is [14-char ID]. Can you look up my record and tell me my member ID number, the binder payment amount, and the binder payment deadline?&quot;</p>
+            </div>
+
+            <p>Three possible outcomes. First, they find you &mdash; they give you the member ID, the binder amount, and the deadline, and you can go pay. Done. Second, they do not find you but they can see the pending 834 queue &mdash; they confirm the file arrived or is expected shortly and can call you back when the account posts, usually within 24 hours. Workable. Third, they do not find you and they do not see anything inbound &mdash; this is the gap state that requires simultaneous action on both sides.</p>
+
+            <h2>Step 3: If the insurer has no record, open a case on both sides</h2>
+
+            <p>Call the Marketplace Call Center at 1-800-318-2596 and report that the insurer has no record of your enrollment. The script here is different from Step 2 because the goal is to get the representative to check the backend 834 transmission log.</p>
+
+            <h3>Marketplace Call Center script</h3>
+
+            <div class="step-box">
+                <p>&quot;My Marketplace application ID is [number]. I confirmed enrollment in [Plan Name] with [Insurer Name] on [date]. I called the insurer and they have no record of my enrollment. Can you look at the 834 transmission log for my record? I need to know whether the file was transmitted successfully, whether it was rejected by the carrier, and whether a resend is queued. Please generate a case reference number for me so I can call back without re-explaining this.&quot;</p>
+            </div>
+
+            <p>The representative can see three states on the backend: transmitted and acknowledged by the carrier, transmitted and acknowledged with errors, or not yet transmitted. Each state has a different resolution path.</p>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Backend state</th>
+                            <th>What it means</th>
+                            <th>What to ask for</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Transmitted, carrier acknowledged</strong></td>
+                            <td>Insurer has the file but has not yet posted it to their member system</td>
+                            <td>Ask the insurer's Marketplace enrollment team to manually process the record</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Transmitted, carrier rejected</strong></td>
+                            <td>Insurer received the file but it failed parsing or validation</td>
+                            <td>Ask Marketplace rep to identify the specific error and request a corrected 834 resend</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Queued, not yet sent</strong></td>
+                            <td>Marketplace has the 834 ready but it is still in the outbound queue</td>
+                            <td>Ask for the expected transmission window and whether the record can be prioritized</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p>If the file was rejected, the most common causes are a data mismatch between the Marketplace record and the carrier's expected data format (wrong state of residence, name spelled differently, policy effective date in a format the carrier does not accept), a plan ID the carrier does not recognize (rare but possible if the plan was withdrawn or renamed), or a system timeout during the transmission window. The Marketplace representative can usually see the specific error code on the backend. Note it down. Ask for a corrected resend and a case reference number.</p>
+
+            <h2>Step 4: Call the insurer's Marketplace enrollment team, not general member services</h2>
+
+            <p>General member services at the insurer is a scripted intake line designed to answer questions about existing active members. It is not set up to resolve enrollment transmission issues. Most insurers run a separate Marketplace enrollment team during the OEP window specifically for cases like this. Ask the general representative to transfer you, or ask for the direct phone number for the Marketplace enrollment team.</p>
+
+            <p>When you reach that team, open with the Marketplace case reference number from Step 3. That number signals that you have already engaged the Marketplace side and gives the enrollment team a specific record to look up. Ask whether the 834 file for your record has arrived in their inbound queue, whether it has been posted to the member system, and if it is pending, when it is expected to post. In many cases the enrollment team can manually process a record that would otherwise sit for 48 to 72 hours in automated workflow.</p>
+
+            <h2>Step 5: Handle the binder premium when no account exists yet</h2>
+
+            <p>You cannot make a binder payment through the insurer's standard billing system until the insurer has set up your account, because there is no account number to bill against. Three workarounds.</p>
+
+            <h3>Ask the insurer's enrollment team for a provisional billing method</h3>
+
+            <p>Many carriers can create a provisional billing record during the OEP window even before the 834 fully posts. This gives you a reference number to make the binder payment against, which the insurer applies to your member account retroactively once the 834 processes. Ask specifically: &quot;Can you set up a provisional billing record so I can pay the binder premium today?&quot;</p>
+
+            <h3>Use HealthCare.gov's direct binder payment option if available</h3>
+
+            <p>During plan confirmation, HealthCare.gov offers a direct binder payment option for participating carriers. The payment is collected by the Marketplace and routed to the insurer. If you selected this option, the binder is already handled &mdash; log back in to HealthCare.gov and confirm the payment posted. If you did not select it during plan confirmation, you may still be able to add it through the dashboard. See our <a href="blog-how-to-pay-aca-binder-premium-january-1-2027-coverage-november-24-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">guide on the binder premium for January 1 coverage</a> for the carrier-by-carrier details.</p>
+
+            <h3>Document a payment attempt in writing if the insurer insists on waiting</h3>
+
+            <p>If the insurer will not accept any form of payment until the 834 posts and the deadline is approaching, send a message through the insurer's member portal (once it is accessible) or an email to the enrollment team stating that you are ready to pay the binder premium as soon as a billing record exists, and asking for written confirmation of the deadline and the preferred payment method. Keep the reply. If the binder is applied late because of insurer processing, that documentation protects your January 1 effective date in a subsequent dispute.</p>
+
+            <div class="warning-box">
+                <strong>Do not send a check without a member ID.</strong> A check mailed to the insurer with only your name and no policy number typically ends up in the unidentified payments queue, which takes weeks to reconcile. During OEP that queue can be months behind. If you do not have a member ID yet, ask the insurer for a policy application number or a quote reference number to put on the check memo line &mdash; any identifier the insurer can match against the pending enrollment is better than nothing.
+            </div>
+
+            <h2>Step 6: Escalate to Advanced Resolution Casework if the gap persists</h2>
+
+            <p>If 48 hours after opening a case on both sides the 834 still has not transmitted or the insurer still has no posted record, ask the Marketplace Call Center to escalate to the Advanced Resolution Casework team. Casework has access to backend tools that Tier 1 and Tier 2 do not, including the authority to force a manual 834 retransmission, override a data mismatch, and grant an Exceptional Circumstances determination if the gap is not resolved by December 15.</p>
+
+            <p>When Casework calls you back (usually within 48 hours), have your case number, the specific error code or transmission log entry if one exists, and the name and date of your insurer contact ready. Ask specifically: &quot;If this is not resolved by December 15, can you grant an Exceptional Circumstances determination that preserves my January 1, 2027 effective date?&quot; Documented 834 failures are a Casework category that frequently qualifies for retroactive effective dates.</p>
+
+            <!-- AdSense placement 2 -->
+
+            <h2>The December 12 to December 15 daily action plan</h2>
+
+            <p>A compressed four-day window that leaves room for the typical 24 to 48 hour callback cycle.</p>
+
+            <div class="step-box">
+                <p><span class="step-number">1</span><strong>Friday December 12.</strong> Log in to HealthCare.gov. Verify enrollment status reads &quot;Confirmed&quot; and note the transmission date. Call the insurer. If they have your record, get the member ID and pay the binder today. If they do not, call the Marketplace Call Center to check the 834 transmission log and get a case reference number.</p>
+                <p><span class="step-number">2</span><strong>Saturday December 13.</strong> Call the insurer's Marketplace enrollment team (not general member services) with the Marketplace case reference number. Ask whether they have received the 834 or whether a resend is expected. If the record is in a rejection state on either side, ask for the specific error code and request a corrected resend.</p>
+                <p><span class="step-number">3</span><strong>Sunday December 14.</strong> Check both systems again. If the record has posted, pay the binder premium today &mdash; the earlier you pay, the less risk of a processing delay on the insurer side. If no resolution, request escalation on the Marketplace side to Advanced Resolution Casework and specifically request an Exceptional Circumstances preservation of the January 1 effective date in case the gap extends past Monday.</p>
+                <p><span class="step-number">4</span><strong>Monday December 15.</strong> Final day. Your plan selection on file as of 11:59 p.m. local time preserves the enrollment on the Marketplace side even if the 834 has not yet transmitted. Call Casework for a status update. Document every call, every ticket, every screenshot. If the gap persists past December 15, file the Exceptional Circumstances SEP request within 60 days.</p>
+            </div>
+
+            <h2>What to do if the gap is not closed by December 15</h2>
+
+            <p>The December 15 deadline is the plan selection deadline, not the 834 transmission deadline. If you selected a plan on or before December 15 and the Marketplace has your enrollment on file, your plan selection is preserved even if the 834 has not reached the insurer by that date. The transmission can complete in late December or early January and still produce January 1 coverage, provided the binder premium is paid by the insurer's deadline (typically December 31, sometimes extended to January 10).</p>
+
+            <p>If the 834 ultimately fails and the insurer never posts your record, the Exceptional Circumstances SEP is the recovery path. Casework reviews these case by case. In documented 834 failures the Marketplace has a track record of granting retroactive coverage back to January 1, with the premium tax credit applied retroactively as well, so you are not paying the unsubsidized premium for the gap months.</p>
+
+            <p>The documentation that supports the Exceptional Circumstances request: the Marketplace plan selection confirmation screenshot with the date and time, the enrollment status page showing &quot;Enrollment Confirmed,&quot; the transmission log entry (ask Casework to capture a screenshot or print-out), the insurer's verbal or written statement that they had no record, and every call reference number and email timestamp from the December 12 to 15 window. File within 60 days of the missed deadline.</p>
+
+            <h2>Related guides on this site</h2>
+
+            <section>
+            <ul>
+                <li><a href="blog-how-to-handle-2027-aca-pending-review-december-8-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">How to handle a 2027 ACA Marketplace pending review status &rarr;</a></li>
+                <li><a href="blog-how-to-change-2027-aca-plan-selection-december-10-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">How to change your 2027 ACA plan selection between December 10 and 15 &rarr;</a></li>
+                <li><a href="blog-how-to-pay-aca-binder-premium-january-1-2027-coverage-november-24-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">How to pay the ACA binder premium for January 1, 2027 coverage &rarr;</a></li>
+                <li><a href="blog-how-to-resolve-aca-marketplace-data-matching-issue-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">How to resolve an ACA Marketplace data matching issue &rarr;</a></li>
+                <li><a href="blog-how-to-compare-2027-aca-marketplace-plans-open-enrollment-2026.html" class="text-teal-primary hover:text-teal-dark font-semibold">How to compare 2027 ACA Marketplace plans &rarr;</a></li>
+                <li><a href="aca-subsidy-calculator.html" class="text-teal-primary hover:text-teal-dark font-semibold">ACA Subsidy Calculator &rarr;</a></li>
+                <li><a href="plan-cost-calculator.html" class="text-teal-primary hover:text-teal-dark font-semibold">Plan Cost Calculator &rarr;</a></li>
+            </ul>
+            </section>
+
+            <!-- AdSense placement 3 -->
+
+            <div class="info-box">
+                <strong>Privacy note:</strong> All calculations on this site happen in your browser. We never collect your data.
+            </div>
+
+            <div class="info-box">
+                <strong>Bottom line:</strong> The confirmation screen on HealthCare.gov is not the same as the insurer having a record. Verify both sides within the next 24 hours. If the insurer has no record, open a case on the Marketplace side to check the 834 transmission log, call the insurer's Marketplace enrollment team with the case reference number, and if the gap persists past December 14, escalate to Advanced Resolution Casework and request preservation of the January 1 effective date under Exceptional Circumstances. Plan selection on file by 11:59 p.m. local time on December 15 is what preserves coverage even if the 834 transmission completes later in December.
+            </div>
+        </section>
+    </article>
+
+    <!-- Footer -->
+    <footer class="bg-teal-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="bg-white text-teal-dark w-8 h-8 rounded flex items-center justify-center font-bold text-lg">$</div>
+                        <span class="font-bold text-xl">HealthCalc</span>
+                    </div>
+                    <p class="text-teal-light text-sm">Free health insurance calculators designed to help you understand costs and make smarter healthcare decisions.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Calculators</h4>
+                    <ul class="space-y-2 text-sm text-teal-light">
+                        <li><a href="plan-cost-calculator.html" class="hover:text-white transition-colors">Plan Cost Calculator</a></li>
+                        <li><a href="aca-subsidy-calculator.html" class="hover:text-white transition-colors">ACA Subsidy Estimator</a></li>
+                        <li><a href="procedure-cost.html" class="hover:text-white transition-colors">Procedure Cost Finder</a></li>
+                        <li><a href="drug-cost-finder.html" class="hover:text-white transition-colors">Drug Cost Finder</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2 text-sm text-teal-light">
+                        <li><a href="blog.html" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="privacy.html" class="hover:text-teal-primary transition-colors">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a href="terms.html" class="hover:text-teal-primary transition-colors">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Disclaimer</h4>
+                    <p class="text-teal-light text-sm">HealthCalc provides educational information only and is not a substitute for professional medical or financial advice. Always consult with qualified professionals for your specific situation.</p>
+                </div>
+            </div>
+            <div class="border-t border-teal-light pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-teal-light">
+                <p>&copy; 2026 HealthCalc. All rights reserved.</p>
+                <p>Last updated December 12, 2026. All our calculators are 100% private &mdash; calculations happen in your browser.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
